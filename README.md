@@ -93,24 +93,6 @@ Open `http://localhost:3000` in your browser.
 | DELETE | `/api/tasks/:id` | Delete a task |
 | GET | `/api/stats` | Get task statistics |
 
-## Deployment
-
-### Backend → Render
-
-1. Push code to GitHub
-2. Go to [render.com](https://render.com) → New Web Service
-3. Connect your repo, set **Root Directory** to `backend`
-4. Build command: `npm install`
-5. Start command: `npm start`
-6. Add environment variable: `MONGO_URI = <your Atlas URI>`
-
-### Frontend → Vercel
-
-1. Go to [vercel.com](https://vercel.com) → New Project
-2. Connect your repo, set **Root Directory** to `frontend`
-3. Add environment variable: `VITE_API_URL = https://your-render-url.onrender.com/api`
-4. Deploy!
-
 ## Tech Stack
 
 - **Frontend**: React 18, Vite, CSS Modules, react-icons
